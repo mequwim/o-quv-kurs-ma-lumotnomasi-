@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talabalar Boshqaruvi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Talabalar Ro'yxati</h1>
+        
+        <div class="form-container">
+            <input type="text" id="fname" placeholder="Ism va Familiya">
+            <input type="text" id="kurs" placeholder="Kurs nomi">
+            <input type="date" id="tugilgan">
+            <input type="text" id="telefon" placeholder="Telefon raqami">
+            
+            <select id="kun">
+                <option value="Toq kunlar">Toq kunlar</option>
+                <option value="Juft kunlar">Juft kunlar</option>
+                <option value="Har kuni">Har kuni</option>
+            </select>
+            
+            <select id="jins">
+                <option value="Erkak">Erkak</option>
+                <option value="Ayol">Ayol</option>
+            </select>
+            
+            <input type="time" id="vaqt">
+            <button onclick="addStudent()" id="main-btn">Ro'yxatga qo'shish</button>
+        </div>
+
+        <hr>
+
+        <div id="students" class="student-list"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
